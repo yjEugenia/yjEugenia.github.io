@@ -24,18 +24,19 @@ My research focuses on trustworthy large language models, with particular intere
 
 # 🔥 News
 
+- *2026.07*: 🎉 Eraser4RAG is accepted by CIKM 2026.
+- *2026.07*: 🎉 GRADE is accepted by COLM 2026.
 - *2025.06*: We will bring our latest achievements to YSSNLP2025 (Dalian) and look forward to communication and sharing.
 - *2025.04*: Released preprint [Learning to Erase Private Knowledge from Multi-Documents for Retrieval-Augmented Large Language Models](https://arxiv.org/pdf/2504.09910).
 - *2024.12*: 🎉 Two papers are accepted by AAAI 2025.
 
 # 📝 Publications 
-
-- ``Preprint`` [GRADE: Probing Knowledge Gaps in LLMs through Gradient Subspace Dynamics](https://arxiv.org/abs/2604.02830). **Yujing Wang**, Yuanbang Liang, Yukun Lai, Hainan Zhang, Hanqi Yan
   
 - ``Preprint`` [Replacing Parameters with Preferences: Federated Alignment of Heterogeneous Vision-Language Models](https://arxiv.org/abs/2605.03426). Shule Lu, **Yujing Wang**, Hainan Zhang, Xiaoshan Yang, Hongwei Zheng, Yongxin Tong, Changsheng Xu, Zhiming Zheng
 
+- ``COLM 2026`` [GRADE: Probing Knowledge Gaps in LLMs through Gradient Subspace Dynamics](https://arxiv.org/abs/2604.02830). **Yujing Wang**, Yuanbang Liang, Yukun Lai, Hainan Zhang, Hanqi Yan
 
-- ``Preprint`` [Learning to Erase Private Knowledge from Multi-Documents for Retrieval-Augmented Large Language Models](https://arxiv.org/pdf/2504.09910v2). **Yujing Wang**, Jinwen Chen, Hainan Zhang, Liang Pang, Yongxin Tong, Binghui Guo, Hongwei Zheng, Zhiming Zheng
+- ``CIKM 2026`` [Learning to Erase Private Knowledge from Multi-Documents for Retrieval-Augmented Large Language Models](https://arxiv.org/pdf/2504.09910v2). **Yujing Wang**, Jinwen Chen, Hainan Zhang, Liang Pang, Yongxin Tong, Binghui Guo, Hongwei Zheng, Zhiming Zheng
 
 - ``AAAI 2025`` [MaFeRw: Query Rewriting with Multi-Aspect Feedbacks for Retrieval-Augmented Large Language Models](https://arxiv.org/pdf/2408.17072). **Yujing Wang**, Hainan Zhang, Liang Pang, Binghui Guo, Hongwei Zheng, Zhiming Zheng
 
