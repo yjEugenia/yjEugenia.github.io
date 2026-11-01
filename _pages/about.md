@@ -17,7 +17,7 @@ redirect_from:
 
 # 👋 About Me
 
-I am Yujing Wang (王誉静), a first-year PhD student in the [NLP Group](https://kclnlp.github.io/index.html), Department of Informatics, King's College London, supervised by [Prof. Hanqi Yan](https://hanqi-qi.github.io/). I received my Master's degree from the School of Artificial Intelligence, Beihang University, advised by [Prof. Hainan Zhang](https://zhanghainan.github.io/). I received my Bachelor’s degree in the School of Mathematical Sciences, Beihang University ([BUAA](https://ev.buaa.edu.cn/)).
+I am Yujing Wang (王誉静), a first-year PhD student in the [NLP Group](https://kclnlp.github.io/index.html), Department of Informatics, King's College London, supervised by [Prof. Hanqi Yan](https://hanqi-qi.github.io/) and [Prof. Yulan He](https://sites.google.com/view/yulanhe). I received my Master's degree from the School of Artificial Intelligence, Beihang University, advised by [Prof. Hainan Zhang](https://zhanghainan.github.io/). I received my Bachelor’s degree in the School of Mathematical Sciences, Beihang University ([BUAA](https://ev.buaa.edu.cn/)).
 
 My research focuses on trustworthy large language models, with particular interests in **reasoning**, **mechanistic interpretability**, and **chain-of-thought faithfulness**.
 
