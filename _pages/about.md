@@ -23,7 +23,7 @@ My research focuses on trustworthy large language models, with particular intere
 
 
 # 🔥 News
-
+- *2026.12*: 🎉 MoR is accepted by AAAI 2027.
 - *2026.08*: 🎉 Eraser4RAG is accepted by CIKM 2026.
 - *2026.07*: 🎉 GRADE is accepted by COLM 2026.
 - *2025.06*: We will bring our latest achievements to YSSNLP2025 (Dalian) and look forward to communication and sharing.
@@ -31,8 +31,9 @@ My research focuses on trustworthy large language models, with particular intere
 - *2024.12*: 🎉 Two papers are accepted by AAAI 2025.
 
 # 📝 Publications 
-  
-- ``Preprint`` [Replacing Parameters with Preferences: Federated Alignment of Heterogeneous Vision-Language Models](https://arxiv.org/abs/2605.03426). Shule Lu, **Yujing Wang**, Hainan Zhang, Xiaoshan Yang, Hongwei Zheng, Yongxin Tong, Changsheng Xu, Zhiming Zheng
+- ``Preprint`` [Verbalising Model's Computation for Chain-of-Thought Faithfulness Detection](https://arxiv.org/abs/2610.23275).  
+
+- ``AAAI 2027`` [Replacing Parameters with Preferences: Federated Alignment of Heterogeneous Vision-Language Models](https://arxiv.org/abs/2605.03426). Shule Lu, **Yujing Wang**, Hainan Zhang, Xiaoshan Yang, Hongwei Zheng, Yongxin Tong, Changsheng Xu, Zhiming Zheng
 
 - ``COLM 2026`` [GRADE: Probing Knowledge Gaps in LLMs through Gradient Subspace Dynamics](https://arxiv.org/abs/2604.02830). **Yujing Wang**, Yuanbang Liang, Yukun Lai, Hainan Zhang, Hanqi Yan
 
